@@ -82,7 +82,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [8Sec Domain Security](https://apis.io/security/8sec/8sec-domain-security/)
+- [8sec Domain Security](https://apis.io/security/8sec/8sec-domain-security/)
 
 ## Where to find this API
 
